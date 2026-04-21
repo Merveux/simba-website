@@ -1,73 +1,68 @@
-# React + TypeScript + Vite
+# Simba Supermarket Online
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive, and multi-language e-commerce platform for Simba Supermarket, built with React, TypeScript, and Vite. This project provides a seamless shopping experience for customers in Rwanda.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Product Catalog:** Browse a wide range of products including groceries, cosmetics, electronics, and more.
+- **Dynamic Search & Filtering:** Quickly find products by name or category.
+- **Detailed Product Views:** View individual product information and related items.
+- **Multilingual Support:** Seamlessly switch between **English, Kinyarwanda, Français, and Kiswahili** with a professional flag-based dropdown.
+- **Responsive Design:** Optimized for a smooth experience across desktops, tablets, and smartphones.
+- **Shopping Cart:** Add, update, and manage items in a sliding cart drawer.
+- **Streamlined Checkout:**
+  - Delivery details for Kigali neighborhoods.
+  - Multiple payment options (MTN MoMo, Airtel Money, and Card).
+  - Realistic payment simulation for MoMo Push notifications.
+- **Professional Footer:** Comprehensive navigation links and store information.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React 19 (TypeScript)
+- **Build Tool:** Vite 8 (Rolldown architecture)
+- **Styling:** Vanilla CSS (Modern CSS variables)
+- **Routing:** React Router 7
+- **Icons & Flags:** SVG Icons and FlagCDN integration
 
-## Expanding the ESLint configuration
+## 📦 Getting Started
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Prerequisites
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- Node.js 20.19+ or 22.12+
+- npm
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Installation
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Merveux/simba-website.git
+   ```
+
+2. Navigate to the project directory:
+   ```bash
+   cd simbawebsite
+   ```
+
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+### Building for Production
+
+To create an optimized production build:
+
+```bash
+npm run build
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+The output will be in the `dist` folder.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 📄 License
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+© 2026 Simba Supermarket. All rights reserved.
