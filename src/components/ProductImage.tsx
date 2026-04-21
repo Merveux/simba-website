@@ -20,7 +20,7 @@ const ProductImage: React.FC<ProductImageProps> = ({ product }) => {
       <img
         src={imgSrc}
         alt={product.name}
-        className={`product-image ${status === 'success' ? 'loaded' : 'fallback'}`}
+        className="product-image"
         onError={handleError}
         onLoad={() => setStatus('success')}
         loading="lazy"

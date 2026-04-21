@@ -378,6 +378,11 @@ body {
   border-radius: 50%;
   animation: spin 1s linear infinite;
   position: absolute;
+  top: 50%;
+  left: 50%;
+  margin-top: -15px;
+  margin-left: -15px;
+  z-index: 1;
 }
 
 @keyframes spin {
@@ -390,15 +395,16 @@ body {
   height: 100%;
   object-fit: contain;
   transition: opacity 0.3s ease-in-out;
+  display: block;
 }
 
-.product-image.loaded {
+.product-image-container.loading .product-image {
+  opacity: 0;
+}
+
+.product-image-container.success .product-image,
+.product-image-container.error .product-image {
   opacity: 1;
-}
-
-.product-image.fallback {
-  opacity: 0.8;
-  filter: contrast(1.1);
 }
 
 .image-error-tag {
